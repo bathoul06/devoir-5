@@ -1,0 +1,98 @@
+
+
+body {
+  background-color: black;
+  color:white;
+  font-family: 'Roboto', sans-serif;
+  
+}
+
+header {
+  background-color: black;
+  color: pink;
+  text-align: center;
+  padding: 10px ;
+  font-weight: bold;
+  border-bottom: 2px solid pink;
+  position: fixed;
+    width: 100%;
+
+}
+
+.hero {
+  text-align: center;
+  padding: 100px;
+}
+
+.hero h1 {
+  color: pink;
+}
+
+.hero p {
+  margin: 20px 0;
+}
+
+.hero .info {
+  margin: 20px 0 ;
+}
+
+.hero button {
+  background-color:pink;
+  color: black;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+}
+
+.hero button{
+  background-color: pink;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.card {
+  background-color: black;
+  border: 3px solid palevioletred;
+  border-radius: 15px;
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+  margin: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color:pink;
+  margin-bottom: 10px;
+}
+
+.card button {
+  background-color: pink;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1em;
+  border-radius: 8px;
+  margin: 15px;
+}
+
+.card button {
+  background-color: pink;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #141422;
+  color: #aaa;
+}
